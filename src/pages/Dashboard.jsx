@@ -18,7 +18,7 @@ const Dashboard = () => {
 
         const fetchAgreements = async () => {
             try {
-                const response = await axios.get('https://rent-credit-backend.onrender.com//api/v1/agreements', {
+                const response = await axios.get('https://rent-credit-backend.onrender.com/api/v1/agreements', {
                     headers: { Authorization: `Bearer ${token}` }
                 });
                 setAgreements(response.data);
@@ -33,7 +33,7 @@ const Dashboard = () => {
     const handlePayRent = async (agreementId) => {
         try {
             // Call the backend transaction route we built earlier
-            const response = await axios.post('https://rent-credit-backend.onrender.com//api/v1/transactions/pay',
+            const response = await axios.post('https://rent-credit-backend.onrender.com/api/v1/transactions/pay',
                 { agreementId },
                 { headers: { Authorization: `Bearer ${token}` } }
             );

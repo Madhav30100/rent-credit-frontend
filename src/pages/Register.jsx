@@ -21,7 +21,7 @@ const Register = () => {
         e.preventDefault();
         try {
             // Send data to your Express Backend!
-            await axios.post('https://rent-credit-backend.onrender.com//api/v1/auth/register',formData);
+            await axios.post('https://rent-credit-backend.onrender.com/api/v1/auth/register',formData);
             alert('Registration successful! please login!');
             navigate('/login');
         } catch (err) {

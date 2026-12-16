@@ -17,7 +17,7 @@ const Login = () => {
         e.preventDefault();
         console.log("Button clicked", mobileNumber)
         try {
-            const response = await axios.post('https://rent-credit-backend.onrender.com//api/v1/auth/login', {
+            const response = await axios.post('https://rent-credit-backend.onrender.com/api/v1/auth/login', {
                 mobileNumber,
                 password
             });
