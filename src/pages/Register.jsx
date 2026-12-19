@@ -42,7 +42,7 @@ const Register = () => {
 
             <select name="role" onChange={handleChange} value={formData.role}>
                 <option value="tenant">I am a Tenant</option>
-                <option value="Landlord">I am a landlord</option>
+                <option value="landlord">I am a landlord</option>
             </select>
 
             <button type="submit" style={{ padding:'10px',background:'green',color:'white',cursor:'pointer' }}>
