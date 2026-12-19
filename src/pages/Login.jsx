@@ -36,7 +36,7 @@ const Login = () => {
 
     return (
         <div style={{ padding: '50px', maxWidth: '400px', margin: 'auto' }}>
-            <h2>Login to RentCredit</h2>
+            <h2>Login to Kirovva</h2>
             {error && <p style={{ coloe: 'red' }}>{error}</p>}
 
             <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>

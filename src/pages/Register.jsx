@@ -31,7 +31,7 @@ const Register = () => {
 
     return(
     <div style={{ padding:'50px',maxWidth:'400px',margin:'auto'}}>
-        <h2>Create an Account</h2>
+        <h2>Create your Kirovva Account</h2>
         {error && <p style={{ color:'red' }}>{error}</p>}
 
         <form onSubmit={handleSubmit} style={{ display:'flex',flexDirection:'column',gap:'10px'}}>

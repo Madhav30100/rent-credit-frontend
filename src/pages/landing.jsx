@@ -5,7 +5,7 @@ const Landing = () => {
         <div style={{ minHeight: '100vh', background: '#0b1220', color: '#fff', fontFamily: 'Arial, sans-serif' }}>
             {/* Navbar */}
             <nav style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '20px 40px', borderBottom: '1px solid #1f2a44' }}>
-                <h2 style={{ margin: 0, color: '#4ade80' }}>RentCredit</h2>
+                <h2 style={{ margin: 0, color: '#4ade80' }}>Kirovva</h2>
                 <div style={{ display: 'flex', gap: '12px' }}>
                     <Link to="/login" style={{ padding: '10px 16px', color: '#fff', textDecoration: 'none', border: '1px solid #334155', borderRadius: '6px' }}>
                         Login
