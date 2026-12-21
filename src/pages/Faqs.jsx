@@ -7,7 +7,7 @@ const Faqs = () => {
     const [faqs, setFaqs] = useState([]);
 
     useEffect(() => {
-        axios.get(`${ API } / api / v1 / cms / faqs`)
+        axios.get(`${API}/api/v1/cms/faqs`)
             .then(res => setFaqs(res.data))
             .catch(err => console.error(err));
     }, []);
