@@ -65,7 +65,7 @@ const Dashboard = () => {
             setAddress('');
             setRentAmount('');
             // Refresh list
-            const res = await axios.get(`${API} / api / v1 / properties`, {
+            const res = await axios.get(`${API}/api/v1/properties`, {
                 headers: { Authorization: `Bearer ${token}` }
             });
             setProperties(res.data);
@@ -77,7 +77,7 @@ const Dashboard = () => {
     const handlePayRent = async (agreementId) => {
         try {
             const response = await axios.post(
-                `${API} / api / v1 / transactions / pay`,
+                `${API}/api/v1/transactions/pay`,
                 { agreementId },
                 { headers: { Authorization: `Bearer ${token}` } }
             );
