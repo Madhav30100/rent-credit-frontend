@@ -28,16 +28,16 @@ const Dashboard = () => {
         const fetchData = async () => {
             try {
                 if (user.role === 'tenant') {
-                    const res = await axios.get(`${API} / api / v1 / agreements`, {
+                    const res = await axios.get(`${API}/api/v1/agreements`, {
                         headers: { Authorization: `Bearer ${token}` }
                     });
                     setAgreements(res.data);
                 } else if (user.role === 'landlord') {
                     const [propRes, txnRes] = await Promise.all([
-                        axios.get(`${API} / api / v1 / properties`, {
+                        axios.get(`${API}/api/v1/properties`, {
                             headers: { Authorization: `Bearer ${token}` }
                         }),
-                        axios.get(`${API} / api / v1 / transactions / landlord`, {
+                        axios.get(`${API}/api/v1/transactions/landlord`, {
                             headers: { Authorization: `Bearer ${token}` }
                         })
                     ]);
