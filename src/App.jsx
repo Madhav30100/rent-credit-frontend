@@ -7,6 +7,7 @@ import Dashboard from './pages/Dashboard';
 import PublicLayout from './components/PublicLayout';
 import CmsPage from './pages/CmsPage';
 import Faqs from './pages/Faqs';
+import AdminPanel from './pages/AdminPanel';
 
 function App() {
   return (
@@ -31,6 +32,7 @@ function App() {
           <Route path="/register" element={<Register />} />
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="*" element={<Navigate to="/" />} />
+          <Route path="/admin" element={<AdminPanel/>}/>
         </Routes>
       </Router>
     </AuthProvider>
